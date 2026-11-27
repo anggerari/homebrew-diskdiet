@@ -10,14 +10,17 @@ cask "diskdiet" do
   desc "Put your storage on a diet: clean dev junk, caches and Docker leftovers"
   homepage "https://github.com/anggerari/diskdiet"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "diskdiet.app"
 
   # The app is not notarized yet (beta); let it open without a Gatekeeper prompt.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/diskdiet.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/diskdiet.app"],
+        must_succeed:   false,
+        writable_paths: ["diskdiet.app"],
+        writable_base:  :appdir
   end
 
   zap trash: [
