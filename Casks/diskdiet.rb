@@ -1,25 +1,25 @@
 cask "diskdiet" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.0-beta.2"
-  sha256 arm:   "29d7e7e1e573b9787a0bdb55659d7120dfe4801065f7a4fe5c00794fbaad269d",
-         intel: "b48f08d8612c327f141d6749da45d61d44f52f4f7ba784920d79a5c7e3c57ba7"
+  version "0.1.0-beta.3"
+  sha256 arm:   "801ac8b9bc739fea200a7cb6e08197282504cc6edd3d63f9a5418a4dc7dc5cc1",
+         intel: "893ca0391232de987296fb77bf4e99d512d6031261d7bc799a3618e00d9c17a3"
 
   url "https://github.com/anggerari/diskdiet/releases/download/v#{version}/diskdiet-app-v#{version}-#{arch}-apple-darwin.zip"
-  name "diskdiet"
+  name "Disk Diet"
   desc "Put your storage on a diet: clean dev junk, caches and Docker leftovers"
   homepage "https://github.com/anggerari/diskdiet"
 
   depends_on macos: :big_sur
 
-  app "diskdiet.app"
+  app "Disk Diet.app"
 
   # The app is not notarized yet (beta); let it open without a Gatekeeper prompt.
   postflight_steps do
     run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/diskdiet.app"],
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Disk Diet.app"],
         must_succeed:   false,
-        writable_paths: ["diskdiet.app"],
+        writable_paths: ["Disk Diet.app"],
         writable_base:  :appdir
   end
 
