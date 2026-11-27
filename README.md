@@ -1,13 +1,13 @@
-# anggerari/homebrew-tap
+# anggerari/homebrew-diskdiet
 
-Homebrew formulae for tools by [@anggerari](https://github.com/anggerari).
+Homebrew tap for [diskdiet](https://github.com/anggerari/diskdiet) (beta): put your storage on a diet. Clean node_modules, build artifacts, caches and Docker leftovers.
 
 ```sh
-brew install anggerari/tap/diskdiet
+# Command-line tool (also includes the diskdiet-gui binary)
+brew install anggerari/diskdiet/diskdiet
+
+# Desktop app (installs diskdiet.app into /Applications, macOS only)
+brew install --cask anggerari/diskdiet/diskdiet
 ```
 
-| Formula | Description |
-|---|---|
-| [diskdiet](https://github.com/anggerari/diskdiet) | Put your storage on a diet: clean node_modules, build artifacts, caches and Docker (beta) |
-
-Formulae are updated automatically by each project's release workflow.
+Upgrade with `brew upgrade`. The formula and cask are updated automatically by diskdiet's release workflow.
