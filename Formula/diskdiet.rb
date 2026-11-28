@@ -1,24 +1,24 @@
 class Diskdiet < Formula
   desc "Put your storage on a diet: clean node_modules, build artifacts, caches and Docker"
   homepage "https://github.com/anggerari/diskdiet"
-  version "0.1.0-beta.4"
+  version "0.1.0-beta.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.4/diskdiet-v0.1.0-beta.4-aarch64-apple-darwin.tar.gz"
-      sha256 "ba9bc75faf3f1d046663f2b520473951523035add012320a4005e21858f126de"
+      url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.5/diskdiet-v0.1.0-beta.5-aarch64-apple-darwin.tar.gz"
+      sha256 "a0107eed1c22cbecc3a1220e577749f356b4ff263a7df566a81411c761c5fab5"
     end
     on_intel do
-      url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.4/diskdiet-v0.1.0-beta.4-x86_64-apple-darwin.tar.gz"
-      sha256 "30c9344cef3ff8ad0c0c6424dbb2305ac20812cc518b34babace550b9676eb7f"
+      url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.5/diskdiet-v0.1.0-beta.5-x86_64-apple-darwin.tar.gz"
+      sha256 "48109597df70f7d7a97d630ddc21f3f4416740be3e3483af3b25de9241c130f8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.4/diskdiet-v0.1.0-beta.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5d37f78516e315a0396fafbd6a94e949f46e3a1a4590d7c35d23797bd11a6ff5"
+      url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.5/diskdiet-v0.1.0-beta.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4feb883df318313e51fa6e8e728473bd5680a6fa95024541d280f6fce5f558a9"
     end
   end
 
