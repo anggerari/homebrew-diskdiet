@@ -1,9 +1,9 @@
 cask "diskdiet" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.0-beta.5"
-  sha256 arm:   "b874ff6ea066f9b7b45cd764c18d2475f56ea280ab565c7c38f600bf01157808",
-         intel: "0bc95c2b46af11c4ef804a57028e8091a2cfffd7fdabf6fdfd9fcae7f04d51cb"
+  version "0.1.0-beta.6"
+  sha256 arm:   "7dbef186ab5669a0fd17b45975ffb5ebf432f8760cb663db655b0c9bbd1b5d84",
+         intel: "9dbb881c8c3cf1a6756e3018cfd5bd9f38fd3da91be71f485714ef5ca2e08085"
 
   url "https://github.com/anggerari/diskdiet/releases/download/v#{version}/diskdiet-app-v#{version}-#{arch}-apple-darwin.zip"
   name "Disk Diet"
@@ -26,9 +26,16 @@ cask "diskdiet" do
         writable_base:  :appdir
   end
 
-  zap trash: [
-    "~/.config/diskdiet",
-    "~/Library/Application Support/diskdiet",
-    "~/Library/Logs/diskdiet.log",
-  ]
+  # Background jobs and the menu bar login item point into the app; remove
+  # them on a full uninstall (brew uninstall --zap).
+  zap launchctl: [
+        "dev.diskdiet.agent",
+        "dev.diskdiet.alert",
+        "dev.diskdiet.menubar",
+      ],
+      trash:     [
+        "~/.config/diskdiet",
+        "~/Library/Application Support/diskdiet",
+        "~/Library/Logs/diskdiet.log",
+      ]
 end
