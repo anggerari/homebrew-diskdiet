@@ -7,7 +7,7 @@ class Diskdiet < Formula
   on_macos do
     on_arm do
       url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.7/diskdiet-v0.1.0-beta.7-aarch64-apple-darwin.tar.gz"
-      sha256 "4817a8abd9b9063b3d75bced489847c6354b636db9fb5862db8c28e98ae34106"
+      sha256 "4b7af042833fcce38974502af7b6bc423dcfce107609e343157cfbfcfc298d10"
     end
     on_intel do
       url "https://github.com/anggerari/diskdiet/releases/download/v0.1.0-beta.7/diskdiet-v0.1.0-beta.7-x86_64-apple-darwin.tar.gz"

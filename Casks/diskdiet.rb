@@ -2,7 +2,7 @@ cask "diskdiet" do
   arch arm: "aarch64", intel: "x86_64"
 
   version "0.1.0-beta.7"
-  sha256 arm:   "7d7f6ffe1acd421baf9c99eea3bfd9535cdf6b46c8b9300db07ebbce6d43376a",
+  sha256 arm:   "4e6ee82dd9cf83ffb187fccb50d8c3cc4ea4a948f3207991f4ced1cc3b67e6f2",
          intel: "15892e6eb882e935d3248603ba4079b9e2f9e69295eefb185f189fd6c75abb2b"
 
   url "https://github.com/anggerari/diskdiet/releases/download/v#{version}/diskdiet-app-v#{version}-#{arch}-apple-darwin.zip"
